@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/shaivisahu/Dsa/tree/master/0010-regular-expression-matching) |
 | [0013-roman-to-integer](https://github.com/shaivisahu/Dsa/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/shaivisahu/Dsa/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shaivisahu/Dsa/tree/master/0017-letter-combinations-of-a-phone-number) |
 ## Dynamic Programming
 |  |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/shaivisahu/Dsa/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/shaivisahu/Dsa/tree/master/0016-3sum-closest) |
 | [1480-running-sum-of-1d-array](https://github.com/shaivisahu/Dsa/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
@@ -66,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/shaivisahu/Dsa/tree/master/0023-merge-k-sorted-lists) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/shaivisahu/Dsa/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
