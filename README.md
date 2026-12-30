@@ -22,15 +22,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/shaivisahu/Dsa/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/shaivisahu/Dsa/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/shaivisahu/Dsa/tree/master/0018-4sum) |
 | [1480-running-sum-of-1d-array](https://github.com/shaivisahu/Dsa/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/shaivisahu/Dsa/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/shaivisahu/Dsa/tree/master/0018-4sum) |
 ## Sorting
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/shaivisahu/Dsa/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/shaivisahu/Dsa/tree/master/0018-4sum) |
 ## Hash Table
 |  |
 | ------- |
